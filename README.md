@@ -54,6 +54,7 @@
 
 - [使用指南](docs/USAGE.md)：安装及日常维护。
 - [故障排查](docs/TROUBLESHOOTING.md)：安装失败、未联网及安全软件提示。
+- [VPN 与 Clash 直连设置](docs/TROUBLESHOOTING.md#vpn-与-clash-直连设置)：让 `2.2.2.3` 通过校园网直连。
 - [开发指南](docs/DEVELOPMENT.md)：源码入口、三层结构、测试及构建。
 - [贡献与发布](CONTRIBUTING.md)：提交流程；[维护与发布指南](docs/MAINTENANCE.md)说明来源与校验。
 - [历史与实验](docs/history/README.md)：旧版说明、独立实验、最终验收及历史测量。
